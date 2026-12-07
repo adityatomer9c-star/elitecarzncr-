@@ -1,0 +1,6 @@
+{
+  "name": "Kora Studio",
+  "description": "Web architecture, brand identity, and high-converting digital storefronts designed and built for modern businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
